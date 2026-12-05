@@ -10,5 +10,9 @@ preferred-citation:
   title: "Exact Polynomial-Time Optimization of Weighted Mean Busy Dates on Identical Parallel Machines"
   authors:
     - name: "The Blank Beyond"
+  status: preprint
+  date-published: "2026-11-27"
   year: 2026
   version: "2026-11-27-r2"
+  doi: 10.5281/zenodo.24876040
+  url: https://zenodo.org/records/24876040

@@ -4,6 +4,8 @@
 
 **Mathematics · Original research · Preliminary finding**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24876040.svg)](https://doi.org/10.5281/zenodo.24876040) [Zenodo preprint](https://zenodo.org/records/24876040) · [All versions](https://doi.org/10.5281/zenodo.24876039)
+
 An exact algorithm addressing a mathematical scheduling question posed in 2010.
 
 ### The paper
